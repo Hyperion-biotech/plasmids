@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" font-family="sans-serif">
+<rect width="1000" height="900" fill="white"/>
+<circle cx="500" cy="450" r="285" fill="none" stroke="#333" stroke-width="3"/>
+<line x1="500" y1="177" x2="500" y2="153" stroke="#999" stroke-width="1.5"/>
+<text x="500" y="203" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">0</text>
+<line x1="661" y1="230" x2="676" y2="210" stroke="#999" stroke-width="1.5"/>
+<text x="646" y="251" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">500</text>
+<line x1="760" y1="368" x2="783" y2="360" stroke="#999" stroke-width="1.5"/>
+<text x="736" y="376" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1000</text>
+<line x1="759" y1="537" x2="781" y2="545" stroke="#999" stroke-width="1.5"/>
+<text x="734" y="529" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1500</text>
+<line x1="657" y1="673" x2="671" y2="693" stroke="#999" stroke-width="1.5"/>
+<text x="642" y="652" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">2000</text>
+<line x1="495" y1="723" x2="494" y2="747" stroke="#999" stroke-width="1.5"/>
+<text x="495" y="697" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">2500</text>
+<line x1="334" y1="667" x2="320" y2="686" stroke="#999" stroke-width="1.5"/>
+<text x="350" y="646" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">3000</text>
+<line x1="238" y1="527" x2="215" y2="534" stroke="#999" stroke-width="1.5"/>
+<text x="263" y="520" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">3500</text>
+<line x1="243" y1="358" x2="221" y2="349" stroke="#999" stroke-width="1.5"/>
+<text x="268" y="366" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">4000</text>
+<line x1="347" y1="224" x2="334" y2="204" stroke="#999" stroke-width="1.5"/>
+<text x="362" y="245" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">4500</text>
+<path d="M 565.4 172.6 A 285 285 0 0 1 584.6 177.8" fill="none" stroke="#f2b705" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="590" y="119" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">tac promoter</text>
+<path d="M 577.9 175.9 A 285 285 0 0 1 596.9 182.0" fill="none" stroke="#ef476f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<line x1="594" y1="160" x2="617" y2="87" stroke="#888" stroke-width="1.5"/>
+<text x="621" y="74" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">lac operator</text>
+<path d="M 591.3 180.0 A 285 285 0 0 1 760.4 334.1" fill="none" stroke="#3a86ff" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="731" y="196" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">GST</text>
+<path d="M 761.4 336.4 A 285 285 0 0 1 768.7 354.9" fill="none" stroke="#3a86ff" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="819" y="324" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">Thrombin site</text>
+<path d="M 763.9 342.4 A 285 285 0 0 1 770.8 361.0" fill="none" stroke="#7b5ea7" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<line x1="786" y1="345" x2="858" y2="319" stroke="#888" stroke-width="1.5"/>
+<text x="871" y="314" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">MCS</text>
+<path d="M 784.8 460.7 A 285 285 0 0 1 587.7 721.2" fill="none" stroke="#e4572e" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="774" y="657" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">AmpR promoter + bla</text>
+<path d="M 527.5 733.7 A 285 285 0 0 1 328.3 677.4" fill="none" stroke="#2a9d8f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="407" y="780" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">ori</text>
+<path d="M 267.3 614.5 A 285 285 0 0 1 312.2 235.6" fill="none" stroke="#ef476f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="159" y="410" font-size="18" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">lacIq + lacI</text>
+<path d="M 315.7 232.6 A 285 285 0 0 1 334.5 218.0" fill="none" stroke="#f2b705" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="289" y="179" font-size="18" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">CAP site + lac promoter</text>
+<path d="M 347.7 209.1 A 285 285 0 0 1 529.1 166.5" fill="none" stroke="#38b000" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="422" y="116" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">lacZ-alpha</text>
+<text x="500" y="428" font-size="34" font-weight="700" text-anchor="middle" fill="#111">pGEX-4T-1</text>
+<text x="500" y="466" font-size="21" text-anchor="middle" fill="#444">4,969 bp</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#777">schematic map</text>
+</svg>

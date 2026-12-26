@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" font-family="sans-serif">
+<rect width="1000" height="900" fill="white"/>
+<circle cx="500" cy="450" r="285" fill="none" stroke="#333" stroke-width="3"/>
+<line x1="500" y1="177" x2="500" y2="153" stroke="#999" stroke-width="1.5"/>
+<text x="500" y="203" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">0</text>
+<line x1="736" y1="312" x2="756" y2="300" stroke="#999" stroke-width="1.5"/>
+<text x="713" y="325" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">500</text>
+<line x1="738" y1="584" x2="759" y2="596" stroke="#999" stroke-width="1.5"/>
+<text x="715" y="571" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1000</text>
+<line x1="504" y1="723" x2="505" y2="747" stroke="#999" stroke-width="1.5"/>
+<text x="504" y="697" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1500</text>
+<line x1="266" y1="591" x2="246" y2="604" stroke="#999" stroke-width="1.5"/>
+<text x="289" y="578" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">2000</text>
+<line x1="260" y1="320" x2="239" y2="308" stroke="#999" stroke-width="1.5"/>
+<text x="283" y="332" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">2500</text>
+<path d="M 620.8 191.9 A 285 285 0 0 1 649.0 207.1" fill="none" stroke="#f2b705" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="663" y="148" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">lac promoter/operator</text>
+<path d="M 659.0 213.5 A 285 285 0 0 1 780.4 398.8" fill="none" stroke="#38b000" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<line x1="755" y1="283" x2="819" y2="241" stroke="#888" stroke-width="1.5"/>
+<text x="830" y="234" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">lacZ-alpha</text>
+<path d="M 669.7 221.0 A 285 285 0 0 1 685.2 233.4" fill="none" stroke="#f2b705" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<line x1="690" y1="211" x2="737" y2="152" stroke="#888" stroke-width="1.5"/>
+<text x="746" y="141" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">SP6 promoter</text>
+<path d="M 683.6 232.1 A 285 285 0 0 1 731.2 283.3" fill="none" stroke="#7b5ea7" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="752" y="217" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">MCS + 3&#x27;-T overhangs</text>
+<path d="M 733.9 287.2 A 285 285 0 0 1 744.7 303.9" fill="none" stroke="#f2b705" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="788" y="264" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">T7 promoter</text>
+<path d="M 777.6 385.4 A 285 285 0 0 1 714.4 637.8" fill="none" stroke="#2a9d8f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="833" y="533" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">f1 origin</text>
+<path d="M 629.1 704.1 A 285 285 0 0 1 223.8 520.1" fill="none" stroke="#e4572e" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="358" y="762" font-size="18" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">bla (AmpR)</text>
+<path d="M 217.3 486.3 A 285 285 0 0 1 432.3 173.1" fill="none" stroke="#2a9d8f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="217" y="256" font-size="18" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">pUC-type ori</text>
+<text x="500" y="428" font-size="34" font-weight="700" text-anchor="middle" fill="#111">pGEM-T Easy</text>
+<text x="500" y="466" font-size="21" text-anchor="middle" fill="#444">3,015 bp</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#777">schematic map</text>
+</svg>

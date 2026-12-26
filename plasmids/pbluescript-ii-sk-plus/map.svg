@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" font-family="sans-serif">
+<rect width="1000" height="900" fill="white"/>
+<circle cx="500" cy="450" r="285" fill="none" stroke="#333" stroke-width="3"/>
+<line x1="500" y1="177" x2="500" y2="153" stroke="#999" stroke-width="1.5"/>
+<text x="500" y="203" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">0</text>
+<line x1="738" y1="317" x2="759" y2="305" stroke="#999" stroke-width="1.5"/>
+<text x="716" y="329" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">500</text>
+<line x1="733" y1="593" x2="753" y2="606" stroke="#999" stroke-width="1.5"/>
+<text x="710" y="579" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1000</text>
+<line x1="489" y1="723" x2="488" y2="747" stroke="#999" stroke-width="1.5"/>
+<text x="490" y="697" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1500</text>
+<line x1="256" y1="573" x2="235" y2="584" stroke="#999" stroke-width="1.5"/>
+<text x="280" y="562" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">2000</text>
+<line x1="274" y1="298" x2="254" y2="284" stroke="#999" stroke-width="1.5"/>
+<text x="295" y="312" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">2500</text>
+<path d="M 501.8 165.0 A 285 285 0 0 1 735.4 289.3" fill="none" stroke="#2a9d8f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="661" y="147" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">f1 origin (+)</text>
+<path d="M 776.7 381.6 A 285 285 0 0 1 780.8 401.0" fill="none" stroke="#f2b705" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="836" y="379" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">T7 promoter</text>
+<path d="M 780.1 397.5 A 285 285 0 0 1 784.7 461.9" fill="none" stroke="#7b5ea7" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<line x1="804" y1="428" x2="880" y2="423" stroke="#888" stroke-width="1.5"/>
+<text x="894" y="422" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">MCS (21 sites)</text>
+<path d="M 784.4 469.2 A 285 285 0 0 1 782.3 489.0" fill="none" stroke="#f2b705" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="841" y="485" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">T3 promoter</text>
+<path d="M 782.7 486.0 A 285 285 0 0 1 725.6 624.1" fill="none" stroke="#38b000" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="817" y="581" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">lac promoter + lacZ-alpha</text>
+<path d="M 680.2 670.8 A 285 285 0 0 1 309.7 662.2" fill="none" stroke="#2a9d8f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="492" y="793" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">ColE1 ori</text>
+<path d="M 253.5 593.0 A 285 285 0 0 1 423.5 175.4" fill="none" stroke="#e4572e" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="182" y="321" font-size="18" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">bla (AmpR)</text>
+<text x="500" y="428" font-size="34" font-weight="700" text-anchor="middle" fill="#111">pBluescript II SK(+)</text>
+<text x="500" y="466" font-size="21" text-anchor="middle" fill="#444">2,961 bp</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#777">schematic map</text>
+</svg>

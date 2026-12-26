@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" font-family="sans-serif">
+<rect width="1000" height="900" fill="white"/>
+<circle cx="500" cy="450" r="285" fill="none" stroke="#333" stroke-width="3"/>
+<line x1="500" y1="177" x2="500" y2="153" stroke="#999" stroke-width="1.5"/>
+<text x="500" y="203" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">0</text>
+<line x1="751" y1="343" x2="773" y2="334" stroke="#999" stroke-width="1.5"/>
+<text x="727" y="354" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">500</text>
+<line x1="696" y1="640" x2="714" y2="656" stroke="#999" stroke-width="1.5"/>
+<text x="678" y="622" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1000</text>
+<line x1="402" y1="705" x2="393" y2="727" stroke="#999" stroke-width="1.5"/>
+<text x="411" y="681" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1500</text>
+<line x1="227" y1="459" x2="203" y2="460" stroke="#999" stroke-width="1.5"/>
+<text x="253" y="458" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">2000</text>
+<path d="M 572.5 174.4 A 285 285 0 0 1 622.5 192.7" fill="none" stroke="#f2b705" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="618" y="128" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">lac promoter/operator</text>
+<path d="M 622.5 192.7 A 285 285 0 0 1 753.9 320.6" fill="none" stroke="#7b5ea7" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="739" y="204" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">lacZ-alpha + MCS</text>
+<path d="M 772.2 534.4 A 285 285 0 0 1 429.4 726.1" fill="none" stroke="#2a9d8f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="667" y="749" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">pMB1 ori (mutated)</text>
+<path d="M 338.8 685.0 A 285 285 0 0 1 379.9 191.6" fill="none" stroke="#e4572e" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="158" y="422" font-size="18" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">bla (AmpR)</text>
+<text x="500" y="428" font-size="34" font-weight="700" text-anchor="middle" fill="#111">pUC19</text>
+<text x="500" y="466" font-size="21" text-anchor="middle" fill="#444">2,686 bp</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#777">schematic map</text>
+</svg>

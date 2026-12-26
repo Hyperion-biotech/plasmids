@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" font-family="sans-serif">
+<rect width="1000" height="900" fill="white"/>
+<circle cx="500" cy="450" r="285" fill="none" stroke="#333" stroke-width="3"/>
+<line x1="500" y1="177" x2="500" y2="153" stroke="#999" stroke-width="1.5"/>
+<text x="500" y="203" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">0</text>
+<line x1="624" y1="207" x2="635" y2="186" stroke="#999" stroke-width="1.5"/>
+<text x="612" y="230" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">500</text>
+<line x1="721" y1="290" x2="741" y2="276" stroke="#999" stroke-width="1.5"/>
+<text x="700" y="305" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1000</text>
+<line x1="770" y1="409" x2="794" y2="405" stroke="#999" stroke-width="1.5"/>
+<text x="744" y="412" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1500</text>
+<line x1="759" y1="536" x2="782" y2="544" stroke="#999" stroke-width="1.5"/>
+<text x="734" y="528" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">2000</text>
+<line x1="692" y1="645" x2="708" y2="662" stroke="#999" stroke-width="1.5"/>
+<text x="673" y="626" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">2500</text>
+<line x1="582" y1="710" x2="589" y2="733" stroke="#999" stroke-width="1.5"/>
+<text x="574" y="686" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">3000</text>
+<line x1="454" y1="719" x2="450" y2="743" stroke="#999" stroke-width="1.5"/>
+<text x="459" y="694" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">3500</text>
+<line x1="337" y1="669" x2="322" y2="688" stroke="#999" stroke-width="1.5"/>
+<text x="352" y="648" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">4000</text>
+<line x1="255" y1="571" x2="234" y2="581" stroke="#999" stroke-width="1.5"/>
+<text x="278" y="559" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">4500</text>
+<line x1="227" y1="446" x2="203" y2="445" stroke="#999" stroke-width="1.5"/>
+<text x="253" y="446" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">5000</text>
+<line x1="259" y1="322" x2="238" y2="311" stroke="#999" stroke-width="1.5"/>
+<text x="282" y="334" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">5500</text>
+<line x1="344" y1="226" x2="330" y2="207" stroke="#999" stroke-width="1.5"/>
+<text x="359" y="248" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">6000</text>
+<path d="M 500.8 165.0 A 285 285 0 0 1 754.0 320.6" fill="none" stroke="#ef476f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="680" y="158" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">lacIq promoter + lacI</text>
+<path d="M 776.7 381.9 A 285 285 0 0 1 780.8 401.4" fill="none" stroke="#f2b705" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="836" y="380" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">tac promoter</text>
+<path d="M 778.9 391.3 A 285 285 0 0 1 782.3 410.9" fill="none" stroke="#ef476f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<line x1="800" y1="398" x2="875" y2="385" stroke="#888" stroke-width="1.5"/>
+<text x="889" y="382" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">lac operator</text>
+<path d="M 781.7 406.7 A 285 285 0 0 1 658.2 687.0" fill="none" stroke="#3a86ff" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="814" y="588" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">malE (MBP)</text>
+<path d="M 658.2 687.0 A 285 285 0 0 1 641.3 697.5" fill="none" stroke="#3a86ff" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="680" y="742" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">Factor Xa site</text>
+<path d="M 652.6 690.7 A 285 285 0 0 1 630.4 703.4" fill="none" stroke="#7b5ea7" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<line x1="652" y1="715" x2="689" y2="781" stroke="#888" stroke-width="1.5"/>
+<text x="696" y="793" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">MCS</text>
+<path d="M 630.4 703.4 A 285 285 0 0 1 559.5 728.7" fill="none" stroke="#38b000" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="615" y="773" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">lacZ-alpha</text>
+<path d="M 426.1 725.2 A 285 285 0 0 1 244.3 575.9" fill="none" stroke="#e4572e" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="282" y="715" font-size="18" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">bla (AmpR)</text>
+<path d="M 225.2 525.6 A 285 285 0 0 1 236.8 340.7" fill="none" stroke="#2a9d8f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="158" y="429" font-size="18" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">pBR322 ori</text>
+<path d="M 248.3 316.3 A 285 285 0 0 1 359.5 202.0" fill="none" stroke="#2a9d8f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="254" y="211" font-size="18" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">M13/f1 origin</text>
+<text x="500" y="428" font-size="34" font-weight="700" text-anchor="middle" fill="#111">pMAL-c2X</text>
+<text x="500" y="466" font-size="21" text-anchor="middle" fill="#444">6,645 bp</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#777">schematic map</text>
+</svg>

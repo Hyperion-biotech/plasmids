@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" font-family="sans-serif">
+<rect width="1000" height="900" fill="white"/>
+<circle cx="500" cy="450" r="285" fill="none" stroke="#333" stroke-width="3"/>
+<line x1="500" y1="177" x2="500" y2="153" stroke="#999" stroke-width="1.5"/>
+<text x="500" y="203" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">0</text>
+<line x1="649" y1="221" x2="662" y2="201" stroke="#999" stroke-width="1.5"/>
+<text x="635" y="243" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">500</text>
+<line x1="750" y1="340" x2="772" y2="331" stroke="#999" stroke-width="1.5"/>
+<text x="726" y="351" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1000</text>
+<line x1="769" y1="495" x2="793" y2="499" stroke="#999" stroke-width="1.5"/>
+<text x="744" y="491" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1500</text>
+<line x1="701" y1="635" x2="718" y2="651" stroke="#999" stroke-width="1.5"/>
+<text x="682" y="617" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">2000</text>
+<line x1="567" y1="715" x2="573" y2="738" stroke="#999" stroke-width="1.5"/>
+<text x="561" y="689" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">2500</text>
+<line x1="411" y1="708" x2="403" y2="731" stroke="#999" stroke-width="1.5"/>
+<text x="420" y="684" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">3000</text>
+<line x1="284" y1="618" x2="266" y2="632" stroke="#999" stroke-width="1.5"/>
+<text x="305" y="602" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">3500</text>
+<line x1="228" y1="472" x2="204" y2="474" stroke="#999" stroke-width="1.5"/>
+<text x="254" y="470" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">4000</text>
+<line x1="260" y1="320" x2="239" y2="309" stroke="#999" stroke-width="1.5"/>
+<text x="283" y="332" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">4500</text>
+<line x1="370" y1="210" x2="359" y2="189" stroke="#999" stroke-width="1.5"/>
+<text x="383" y="233" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">5000</text>
+<path d="M 575.6 175.2 A 285 285 0 0 1 731.5 283.8" fill="none" stroke="#f2b705" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="696" y="169" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">CMV enhancer/promoter</text>
+<path d="M 739.7 295.8 A 285 285 0 0 1 749.8 312.9" fill="none" stroke="#f2b705" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="795" y="275" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">T7 promoter</text>
+<path d="M 745.2 304.7 A 285 285 0 0 1 762.3 338.6" fill="none" stroke="#7b5ea7" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<line x1="772" y1="312" x2="840" y2="278" stroke="#888" stroke-width="1.5"/>
+<text x="852" y="272" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">MCS</text>
+<path d="M 764.6 344.1 A 285 285 0 0 1 782.9 415.4" fill="none" stroke="#ef476f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="832" y="365" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">BGH poly(A)</text>
+<path d="M 784.3 430.6 A 285 285 0 0 1 759.4 568.1" fill="none" stroke="#2a9d8f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="837" y="511" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">f1 origin</text>
+<path d="M 758.7 569.6 A 285 285 0 0 1 692.3 660.3" fill="none" stroke="#2a9d8f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="777" y="652" font-size="18" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">SV40 promoter + ori</text>
+<path d="M 676.8 673.6 A 285 285 0 0 1 429.5 726.1" fill="none" stroke="#e4572e" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="571" y="785" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">NeoR/KanR</text>
+<path d="M 375.7 706.4 A 285 285 0 0 1 338.6 684.9" fill="none" stroke="#ef476f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="328" y="747" font-size="18" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">SV40 poly(A)</text>
+<path d="M 253.5 593.0 A 285 285 0 0 1 223.9 379.5" fill="none" stroke="#2a9d8f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="160" y="497" font-size="18" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">pMB1 (pUC) ori</text>
+<path d="M 239.5 334.3 A 285 285 0 0 1 455.3 168.5" fill="none" stroke="#e4572e" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="291" y="178" font-size="18" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">bla (AmpR)</text>
+<text x="500" y="428" font-size="34" font-weight="700" text-anchor="middle" fill="#111">pcDNA3.1(+)</text>
+<text x="500" y="466" font-size="21" text-anchor="middle" fill="#444">5,428 bp</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#777">schematic map</text>
+</svg>
