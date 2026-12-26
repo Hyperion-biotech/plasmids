@@ -1,3 +1,5 @@
+![DNA helix with plasmid rings and qPCR curves](assets/banner.webp)
+
 # Plasmids
 
 A small atlas of classic laboratory plasmids, collected by Jimmy Huygen.
