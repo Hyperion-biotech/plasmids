@@ -2,7 +2,7 @@
 
 # Plasmids
 
-A small atlas of classic laboratory plasmids, collected by Jimmy Huygen.
+A small atlas of classic laboratory plasmids.
 Each plasmid page starts with a large circular map showing all its built-in
 features - origin of replication, selectable markers, promoters, cloning
 sites, tags and reporters - followed by a feature table explaining what
