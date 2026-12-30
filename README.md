@@ -36,11 +36,37 @@ bacteria / plant.
 | [pGreenII 0029 62-SK](plasmids/pgreenii-0029-62-sk/) | circa 4.6 kb | Small binary overexpression vector, 35S::MCS (needs pSoup) | Kanamycin / kanamycin |
 | [pEarleyGate100](plasmids/pearleygate100/) | 11,650 bp | Gateway destination vector, 35S, no tag | Kanamycin / Basta |
 | [pGWB5](plasmids/pgwb5/) | 17,992 bp | Gateway destination vector, 35S, C-terminal sGFP | Kanamycin / kanamycin + hygromycin |
+| [pBIN61-p19](plasmids/pbin61-p19/) | circa 13.2 kb | Silencing-suppressor helper, 35S::p19 (co-infiltrate to boost expression) | Kanamycin / kanamycin |
 
 Standard protocol: [Agrobacterium-mediated transient expression with a 35S
 plasmid](protocols/agrobacterium-35s-transient-expression.md) - agro-infiltration
 of *Nicotiana benthamiana*, with controls, troubleshooting and a short
 overview of stable transformation.
+
+## Plant plasmids: UBQ10 and actin promoters (35S alternatives)
+
+CaMV 35S is strong but not always the best choice: in stable lines it can
+silence in a patchy way, in transient assays expression often fades after a
+few days, and in monocots such as rice it is comparatively weak. Two
+classic constitutive alternatives:
+
+- **Arabidopsis UBQ10** - moderate but prolonged expression. Grefen et al.
+  (2010) showed UBQ10-driven expression stayed elevated for more than two
+  weeks after transient transformation, unlike the 35S equivalent, and
+  later work used UBQ10 precisely because 35S silencing made stable sensor
+  lines unreliable. It can be weaker than 35S in tobacco, so it trades peak
+  strength for stability and a more native expression level.
+- **Rice Actin1 (Act1)** - a monocot housekeeping promoter (with its
+  essential 5' intron) that is constitutively active in rice and other
+  cereals, where 35S is weaker and more tissue-dependent. In the pGA
+  series it is the deliberate "mild expression" option next to the strong
+  maize ubiquitin vectors.
+
+| Plasmid | Size | Type | Selection |
+| --- | --- | --- | --- |
+| [pUB-DEST](plasmids/pub-dest/) | 10,818 bp | Gateway destination vector, UBQ10 promoter, no tag (tagged versions exist) | Spectinomycin / Basta |
+| [pGA3780](plasmids/pga3780/) | circa 13 kb | Rice binary vector, Act1 promoter::MCS, mild expression | Tetracycline / hygromycin |
+
 
 ## How to read the maps
 

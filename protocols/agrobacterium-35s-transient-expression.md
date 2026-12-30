@@ -30,8 +30,8 @@ transformation needed.
 - Infiltration buffer: 10 mM MES pH 5.6, 10 mM MgCl2, 150-200 uM
   acetosyringone (add fresh from a DMSO stock)
 - 1 mL needleless syringes, marker pen, labels
-- Optional: silencing suppressor construct (e.g. 35S::p19) as a separate
-  *Agrobacterium* culture
+- Optional: silencing suppressor construct (e.g. [pBIN61-p19](../plasmids/pbin61-p19/),
+  35S::p19) as a separate *Agrobacterium* culture
 
 ## Controls (always include)
 
