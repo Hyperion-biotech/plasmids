@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" font-family="sans-serif">
+<rect width="1000" height="900" fill="white"/>
+<circle cx="500" cy="450" r="285" fill="none" stroke="#333" stroke-width="3"/>
+<line x1="500" y1="153" x2="500" y2="129" stroke="#999" stroke-width="1.5"/>
+<text x="500" y="188" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">0</text>
+<line x1="687" y1="220" x2="703" y2="201" stroke="#999" stroke-width="1.5"/>
+<text x="665" y="247" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">500</text>
+<line x1="791" y1="390" x2="814" y2="385" stroke="#999" stroke-width="1.5"/>
+<text x="757" y="397" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1000</text>
+<line x1="764" y1="587" x2="785" y2="598" stroke="#999" stroke-width="1.5"/>
+<text x="733" y="571" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">1500</text>
+<line x1="618" y1="722" x2="628" y2="744" stroke="#999" stroke-width="1.5"/>
+<text x="604" y="690" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">2000</text>
+<line x1="420" y1="736" x2="413" y2="759" stroke="#999" stroke-width="1.5"/>
+<text x="429" y="702" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">2500</text>
+<line x1="257" y1="621" x2="238" y2="635" stroke="#999" stroke-width="1.5"/>
+<text x="286" y="601" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">3000</text>
+<line x1="204" y1="430" x2="180" y2="428" stroke="#999" stroke-width="1.5"/>
+<text x="239" y="432" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">3500</text>
+<line x1="283" y1="247" x2="265" y2="231" stroke="#999" stroke-width="1.5"/>
+<text x="309" y="271" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">4000</text>
+<line x1="460" y1="156" x2="456" y2="132" stroke="#999" stroke-width="1.5"/>
+<text x="464" y="190" font-size="15" fill="#666" text-anchor="middle" dominant-baseline="middle">4500</text>
+<path d="M 576.9 175.6 A 285 285 0 0 1 694.5 241.7" fill="none" stroke="#f2b705" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="669" y="149" font-size="17" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">CaMV 35S promoter</text>
+<path d="M 702.9 249.9 A 285 285 0 0 1 745.5 305.3" fill="none" stroke="#7b5ea7" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="773" y="240" font-size="17" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">MCS (pBluescript)</text>
+<path d="M 749.4 312.0 A 285 285 0 0 1 784.3 430.6" fill="none" stroke="#e377c2" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="831" y="352" font-size="17" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">CaMV terminator</text>
+<path d="M 768.5 545.4 A 285 285 0 0 1 500.0 735.0" fill="none" stroke="#e4572e" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="699" y="732" font-size="17" font-weight="600" fill="#111" text-anchor="start" dominant-baseline="middle">nos-nptII (plant KanR)</text>
+<path d="M 386.5 711.4 A 285 285 0 0 1 215.7 469.4" fill="none" stroke="#e4572e" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="218" y="649" font-size="17" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">KanR (bacterial)</text>
+<path d="M 231.5 354.6 A 285 285 0 0 1 386.5 188.6" fill="none" stroke="#2a9d8f" stroke-width="34" stroke-linecap="butt" opacity="0.88"/>
+<text x="248" y="215" font-size="17" font-weight="600" fill="#111" text-anchor="end" dominant-baseline="middle">pSa ori (needs pSoup)</text>
+<text x="500" y="428" font-size="32" font-weight="700" text-anchor="middle" fill="#111">pGreenII 0029 62-SK</text>
+<text x="500" y="466" font-size="21" text-anchor="middle" fill="#444">circa 4.6 kb</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#777">schematic map</text></svg>

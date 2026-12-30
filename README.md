@@ -23,6 +23,25 @@ each element does.
 | [pcDNA3.1(+)](plasmids/pcdna3-1-plus/) | 5,428 bp | Mammalian expression vector | Ampicillin (E. coli) + neomycin/G418 (mammalian) |
 | [pEGFP-N1](plasmids/pegfp-n1/) | 4,733 bp | Mammalian fluorescent fusion vector | Kanamycin (E. coli) + neomycin/G418 (mammalian) |
 
+## Plant plasmids: CaMV 35S expression vectors
+
+Binary vectors for *Agrobacterium*-mediated plant transformation, all built
+around the strong constitutive CaMV 35S promoter. Selection is listed as
+bacteria / plant.
+
+| Plasmid | Size | Type | Selection |
+| --- | --- | --- | --- |
+| [pBI121](plasmids/pbi121/) | 14,758 bp | Binary vector, 35S::GUS reporter | Kanamycin / kanamycin |
+| [pCAMBIA1302](plasmids/pcambia1302/) | 10,549 bp | Binary vector, enhanced 35S::MCS-mgfp5 | Kanamycin / hygromycin |
+| [pGreenII 0029 62-SK](plasmids/pgreenii-0029-62-sk/) | circa 4.6 kb | Small binary overexpression vector, 35S::MCS (needs pSoup) | Kanamycin / kanamycin |
+| [pEarleyGate100](plasmids/pearleygate100/) | 11,650 bp | Gateway destination vector, 35S, no tag | Kanamycin / Basta |
+| [pGWB5](plasmids/pgwb5/) | 17,992 bp | Gateway destination vector, 35S, C-terminal sGFP | Kanamycin / kanamycin + hygromycin |
+
+Standard protocol: [Agrobacterium-mediated transient expression with a 35S
+plasmid](protocols/agrobacterium-35s-transient-expression.md) - agro-infiltration
+of *Nicotiana benthamiana*, with controls, troubleshooting and a short
+overview of stable transformation.
+
 ## How to read the maps
 
 - The circle is the plasmid DNA; numbers around the ring are base-pair positions.
