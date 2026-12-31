@@ -41,7 +41,7 @@ bacteria / plant.
 Standard protocol: [Agrobacterium-mediated transient expression with a 35S
 plasmid](protocols/agrobacterium-35s-transient-expression.md) - agro-infiltration
 of *Nicotiana benthamiana*, with controls, troubleshooting and a short
-overview of stable transformation.
+overview of stable transformation. Materials & Methods sheet: [protocols/agrobacterium-35s-transient-expression-materials-and-methods.md](protocols/agrobacterium-35s-transient-expression-materials-and-methods.md).
 
 ## Plant plasmids: UBQ10 and actin promoters (35S alternatives)
 

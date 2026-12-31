@@ -17,6 +17,8 @@ transformation needed.
 > waste before disposal. Never release infiltrated plants or bacteria into
 > the environment.
 
+Materials & Methods sheet: [agrobacterium-35s-transient-expression-materials-and-methods.md](agrobacterium-35s-transient-expression-materials-and-methods.md)
+
 ## Materials
 
 - *A. tumefaciens* strain suited to transient expression, e.g. GV3101
